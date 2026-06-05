@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Detail — Abdulloh Bekzod</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <style>
+    .project-hero-placeholder {
+      width: 100%; height: 480px;
+      background: var(--bg3);
+      border-radius: var(--radius-lg);
+      display: flex; align-items: center; justify-content: center;
+      border: 1px solid var(--border);
+      margin-bottom: 48px;
+    }
+    .project-hero-placeholder span {
+      font-family: 'Syne', sans-serif;
+      font-size: 6rem; font-weight: 800; color: var(--text3);
+    }
+    .gallery-placeholder {
+      width: 100%; height: 280px;
+      background: var(--bg3); border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .gallery-placeholder span { color: var(--text3); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">AB<span class="logo-dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="works.html" class="nav-link active">Works</a></li>
+      <li><a href="skills.html" class="nav-link">Skills</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn-talk">Let's Talk <span class="btn-icon">+</span></a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="works.html" class="active">Works</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn-talk mobile-talk">Let's Talk +</a>
+  </div>
+</nav>
+
+<main>
+
+<section class="page-hero section">
+  <div class="container">
+    <a href="works.html" class="breadcrumb">← Back to Works</a>
+    <div class="project-tags" style="margin: 1rem 0;" id="projectTags"></div>
+    <h1 class="page-title" data-animate id="projectTitle">Project Title</h1>
+  </div>
+</section>
+
+<section class="project-detail section">
+  <div class="container">
+    <div class="project-hero-placeholder" data-animate>
+      <span id="projectInitial">P</span>
+    </div>
+
+    <div class="project-detail-grid" data-animate>
+      <div class="project-desc-col">
+        <h2>Project Overview</h2>
+        <p id="projectDesc"></p>
+      </div>
+      <div class="project-meta-col" id="projectLinks"></div>
+    </div>
+
+    <div class="project-gallery" data-animate>
+      <div class="gallery-placeholder"><span>Gallery Image 1</span></div>
+      <div class="gallery-placeholder"><span>Gallery Image 2</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="related-section section">
+  <div class="container">
+    <h2 class="section-title" data-animate>Other Projects</h2>
+    <div class="projects-grid" data-animate id="relatedProjects"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-container">
+    <a href="index.html" class="footer-logo">AB<span class="logo-dot">.</span></a>
+    <p class="footer-copy">© 2024 Abdulloh Bekzod. All rights reserved.</p>
+    <a href="#top" class="back-to-top" id="backToTop">Back to Top ↑</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+// Project data
+const projects = {
+  1: {
+    title: "Financy – Banking Website",
+    categories: ["UI/UX Design", "Web Development"],
+    desc: "Financy is a modern digital banking platform designed to simplify financial management for everyday users. The project involved full UX research, wireframing, prototyping in Figma, and frontend implementation. Key features include a clean dashboard, transaction history, budget tracking, and onboarding flows. The design language focuses on trust, clarity, and ease of use.",
+    live: "#",
+    github: "#",
+    bg: "#1a1a1a"
+  },
+  2: {
+    title: "Taskly – Dashboard UI",
+    categories: ["UI/UX Design", "Dashboard"],
+    desc: "Taskly is a productivity-focused project management dashboard. Designed for teams and individuals to manage tasks, track deadlines, and collaborate efficiently. The UI features a dark aesthetic with clear data visualization, drag-and-drop task management, and a customizable sidebar. Built with a focus on reducing cognitive load and improving workflow efficiency.",
+    live: "#",
+    github: "#",
+    bg: "#0d1117"
+  },
+  3: {
+    title: "Furniro – E-commerce Website",
+    categories: ["UI/UX Design", "Web Development"],
+    desc: "Furniro is an e-commerce platform for a premium furniture brand. The design emphasizes product photography, clean typography, and an intuitive shopping experience. Features include category filtering, product comparison, a wishlist system, and a streamlined checkout flow. The goal was to create a luxury brand experience that converts visitors into buyers.",
+    live: "#",
+    github: "#",
+    bg: "#1a1a2e"
+  },
+  4: {
+    title: "FitTrack – Mobile App",
+    categories: ["Mobile", "UI/UX Design"],
+    desc: "FitTrack is a health and fitness tracking mobile application. Users can log workouts, track nutrition, monitor progress, and set fitness goals. The app features a personalized dashboard, animated progress rings, workout library, and social sharing capabilities. Designed with accessibility in mind and a motivating visual system.",
+    live: "#",
+    github: "#",
+    bg: "#0d1b2a"
+  },
+  5: {
+    title: "Homely – Real Estate Platform",
+    categories: ["Web Development", "UI/UX Design"],
+    desc: "Homely is a real estate platform connecting buyers, sellers, and renters. The platform features advanced search and filtering, interactive map integration, virtual tours, mortgage calculator, and agent profiles. The design prioritizes trust-building elements and makes complex property data easy to digest.",
+    live: "#",
+    github: "#",
+    bg: "#1a0d2e"
+  },
+  6: {
+    title: "DataViz – Analytics Dashboard",
+    categories: ["Dashboard", "Web Development"],
+    desc: "DataViz is an enterprise analytics dashboard for business intelligence. It visualizes complex datasets through interactive charts, heatmaps, KPI cards, and trend analysis. The dashboard is fully responsive and supports real-time data updates. Designed for data analysts and business managers who need actionable insights at a glance.",
+    live: "#",
+    github: "#",
+    bg: "#0d2a1a"
+  }
+};
+
+// Load project from URL param
+const params = new URLSearchParams(window.location.search);
+const id = params.get('id') || '1';
+const p = projects[id] || projects[1];
+
+document.title = p.title + ' — Abdulloh Bekzod';
+document.getElementById('projectTitle').textContent = p.title;
+document.getElementById('projectInitial').textContent = p.title[0];
+document.getElementById('projectDesc').textContent = p.desc;
+
+const tagsEl = document.getElementById('projectTags');
+p.categories.forEach(cat => {
+  const span = document.createElement('span');
+  span.className = 'tag';
+  span.textContent = cat;
+  tagsEl.appendChild(span);
+});
+
+const linksEl = document.getElementById('projectLinks');
+if (p.live) linksEl.innerHTML += `<a href="${p.live}" class="btn-primary" style="margin-bottom:12px">Live Demo ↗</a>`;
+if (p.github) linksEl.innerHTML += `<a href="${p.github}" class="btn-secondary">View Code</a>`;
+
+// Related projects
+const relatedEl = document.getElementById('relatedProjects');
+const relatedIds = Object.keys(projects).filter(k => k !== id).slice(0, 3);
+relatedEl.innerHTML = relatedIds.map(rid => {
+  const rp = projects[rid];
+  return `
+    <div class="project-card">
+      <a href="project-detail.html?id=${rid}" class="project-thumb project-thumb-sample" style="background:${rp.bg}">
+        <div class="sample-project-content"><h4>${rp.title}</h4></div>
+        <div class="project-overlay"><span class="overlay-icon">↗</span></div>
+      </a>
+      <div class="project-info">
+        <h3 class="project-title"><a href="project-detail.html?id=${rid}">${rp.title}</a></h3>
+        <div class="project-tags">${rp.categories.map(c => `<span class="tag">${c}</span>`).join('')}</div>
+      </div>
+    </div>`;
+}).join('');
+</script>
+</body>
+</html>
